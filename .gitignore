@@ -1,0 +1,32 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+wp-config.php
+*.pem
+*.key
+
+# Database and backups
+*.sql
+*.sql.gz
+*.zip
+backups/
+
+# WordPress runtime
+uploads/
+cache/
+
+# Logs
+*.log
