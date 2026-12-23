@@ -1,0 +1,211 @@
+/**
+ * JamSession Masthead & Navigation
+ */
+
+.js-masthead {
+    background: var(--js-color-canvas);
+    color: var(--js-color-primary);
+    position: relative;
+}
+
+/* Brand Identity */
+
+.js-masthead__identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: clamp(1rem, 2vw, 1.75rem);
+    gap: var(--js-space-2);
+}
+
+.js-brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--js-space-2);
+    max-width: 100%;
+    color: var(--js-color-primary);
+    text-decoration: none;
+}
+
+.js-brand:hover {
+    color: var(--js-color-primary);
+}
+
+.js-brand__logo {
+    display: block;
+    width: clamp(56px, 6vw, 88px);
+    height: auto;
+    flex-shrink: 0;
+}
+
+.js-brand__name {
+    font-family: var(--js-font-heading);
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: var(--js-weight-bold);
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.js-brand__accent {
+    color: var(--js-color-accent);
+}
+
+.js-brand__tagline {
+    margin: 0;
+    color: var(--js-color-text-secondary);
+    font-size: var(--js-text-sm);
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Navigation */
+
+.js-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--js-space-4);
+    padding-block: var(--js-space-3);
+    border-block-start: 1px solid var(--js-color-primary);
+    border-block-end: 1px solid var(--js-color-divider);
+}
+
+.js-primary-menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--js-space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.js-primary-menu a {
+    display: block;
+    padding-block: var(--js-space-2);
+    font-family: var(--js-font-ui);
+    font-size: var(--js-text-sm);
+    font-weight: var(--js-weight-medium);
+    color: var(--js-color-primary);
+    text-decoration: none;
+}
+
+.js-primary-menu a:hover,
+.js-primary-menu .current-menu-item > a {
+    color: var(--js-color-link);
+}
+
+/* Search */
+
+.js-header-search {
+    display: flex;
+    align-items: center;
+    width: 180px;
+    max-width: 100%;
+    border-block-end: 1px solid var(--js-color-border);
+}
+
+.js-header-search input {
+    width: 100%;
+    min-width: 0;
+    padding: var(--js-space-2);
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    font-size: var(--js-text-sm);
+    color: var(--js-color-primary);
+}
+
+.js-header-search button,
+.js-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--js-space-2);
+    min-height: 44px;
+    min-width: 44px;
+    padding: var(--js-space-2);
+    border: 0;
+    background: transparent;
+    color: var(--js-color-primary);
+    cursor: pointer;
+}
+
+.js-header-search button:hover,
+.js-menu-toggle:hover {
+    background: var(--js-color-surface-muted);
+    color: var(--js-color-primary);
+}
+
+.js-menu-toggle,
+.js-masthead [hidden] {
+    display: none;
+}
+
+/* Mobile and Tablet */
+
+@media (max-width: 900px) {
+
+    .js-masthead__identity {
+        padding-block: var(--js-space-5);
+    }
+
+    .js-navigation {
+        flex-wrap: wrap;
+    }
+
+    .js-menu-toggle:not([hidden]) {
+        display: inline-flex;
+    }
+
+    .js-primary-nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .js-primary-menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .js-primary-menu a {
+        padding-block: var(--js-space-3);
+        border-block-end: 1px solid var(--js-color-divider);
+    }
+
+    .js-header-search {
+        width: min(180px, 55%);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .js-brand__logo {
+        width: 52px;
+    }
+
+    .js-brand__name {
+        font-size: 1.75rem;
+    }
+
+    .js-brand {
+        gap: var(--js-space-2);
+    }
+
+    .js-masthead__identity {
+        padding-block: var(--js-space-4);
+    }
+
+    .js-brand__tagline {
+        font-size: var(--js-text-xs);
+    }
+}
+
+@media (max-width: 900px) {
+    .js-masthead__identity {
+        padding-block: 1rem;
+    }
+}

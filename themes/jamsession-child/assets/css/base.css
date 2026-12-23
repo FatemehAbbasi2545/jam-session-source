@@ -1,0 +1,40 @@
+/**
+ * JamSession Base Styles
+ */
+
+body {
+    background-color: var(--js-color-background);
+    color: var(--js-color-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--js-color-heading);
+}
+
+a {
+    color: var(--js-color-link);
+}
+
+a:hover {
+    color: var(--js-color-link-hover);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--js-color-divider);
+}
+
+:focus-visible {
+    outline: 2px solid var(--js-color-focus);
+    outline-offset: 3px;
+}
+
+::selection {
+    background-color: var(--js-color-primary);
+    color: var(--js-color-surface);
+}

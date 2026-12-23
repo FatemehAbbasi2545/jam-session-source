@@ -1,0 +1,103 @@
+/**
+ * JamSession UI Components
+ */
+
+/* Section Heading */
+
+.js-section-heading {
+    border-inline-start: 4px solid var(--js-color-accent);
+    padding-inline-start: var(--js-space-3);
+    margin-block: 0 var(--js-space-6);
+    font-size: var(--js-text-2xl);
+    font-weight: var(--js-weight-bold);
+}
+
+/* Editorial Labels */
+
+.js-editorial-label,
+.js-article-category {
+    color: var(--js-color-link);
+    font-family: var(--js-font-ui);
+    font-size: var(--js-text-sm);
+    font-weight: var(--js-weight-medium);
+}
+
+/* Article Metadata */
+
+.js-article-date {
+    color: var(--js-color-text-secondary);
+    font-size: var(--js-text-sm);
+}
+
+/* Editorial Link */
+
+.js-editorial-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--js-space-2);
+    color: var(--js-color-link);
+    font-weight: var(--js-weight-medium);
+    text-decoration: none;
+}
+
+.js-editorial-link:hover {
+    color: var(--js-color-primary);
+}
+
+/* Article Card */
+
+.js-article-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding-block-end: var(--js-space-5);
+    border-block-end: 1px solid var(--js-color-divider);
+}
+
+.js-article-card__image {
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--js-color-surface-muted);
+}
+
+.js-article-card__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.js-article-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--js-space-3);
+    padding-block-start: var(--js-space-4);
+}
+
+.js-article-card__title {
+    margin: 0;
+    font-size: var(--js-text-xl);
+    line-height: var(--js-leading-tight);
+}
+
+.js-article-card__title a {
+    color: var(--js-color-heading);
+    text-decoration: none;
+}
+
+.js-article-card__title a:hover {
+    color: var(--js-color-link);
+}
+
+.js-article-card__excerpt {
+    margin: 0;
+    color: var(--js-color-text-secondary);
+    font-size: var(--js-text-sm);
+    line-height: var(--js-leading-normal);
+}
+
+.js-article-card .js-article-date {
+    margin-block-start: auto;
+}

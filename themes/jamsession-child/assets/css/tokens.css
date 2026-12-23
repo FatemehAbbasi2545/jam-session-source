@@ -1,0 +1,95 @@
+/**
+ * JamSession Design System
+ * Version: 1.0
+ * Color Tokens
+ */
+
+:root {
+    /* Brand Colors */
+
+    --js-color-primary: #2E3143;
+    --js-color-accent: #CC5500;
+    --js-color-canvas: #F5F3EF;
+
+    /* Functional Colors */
+
+    --js-color-text-primary: #262730;
+    --js-color-text-secondary: #626471;
+    --js-color-border: #DCD8D1;
+    --js-color-surface: #FCFBF8;
+    --js-color-accent-hover: #A84300;
+    --js-color-surface-muted: #EAE6DF;
+
+    /* Semantic Colors */
+
+    --js-color-background: var(--js-color-canvas);
+    --js-color-heading: var(--js-color-primary);
+    --js-color-body: var(--js-color-text-primary);
+    --js-color-link: var(--js-color-accent-hover);
+    --js-color-link-hover: var(--js-color-primary);
+    --js-color-divider: var(--js-color-border);
+    --js-color-focus: var(--js-color-accent);
+
+    /* Font Families */
+
+    --js-font-heading: 'Estedad', Tahoma, sans-serif;
+    --js-font-body: 'Vazirmatn', Tahoma, sans-serif;
+    --js-font-ui: var(--js-font-heading);
+    --js-font-code: 'JetBrains Mono', Consolas, monospace;
+
+    /* Font Weights */
+
+    --js-weight-regular: 400;
+    --js-weight-medium: 500;
+    --js-weight-semibold: 600;
+    --js-weight-bold: 700;
+
+    /* Font Sizes */
+
+    --js-text-xs: 0.75rem;
+    --js-text-sm: 0.875rem;
+    --js-text-base: 1rem;
+    --js-text-lg: 1.125rem;
+    --js-text-xl: 1.25rem;
+    --js-text-2xl: 1.5rem;
+    --js-text-3xl: 2rem;
+    --js-text-4xl: 2.5rem;
+
+    /* Line Heights */
+
+    --js-leading-tight: 1.5;
+    --js-leading-normal: 1.8;
+    --js-leading-reading: 2;
+    --js-leading-code: 1.7;
+
+    /* Spacing Scale */
+
+    --js-space-1: 0.25rem;
+    --js-space-2: 0.5rem;
+    --js-space-3: 0.75rem;
+    --js-space-4: 1rem;
+    --js-space-5: 1.5rem;
+    --js-space-6: 2rem;
+    --js-space-7: 2.5rem;
+    --js-space-8: 3rem;
+    --js-space-9: 4rem;
+    --js-space-10: 5rem;
+    --js-space-11: 6rem;
+    --js-space-12: 8rem;
+
+    /* Container Widths */
+
+    --js-container-wide: 90rem;
+    --js-container-standard: 75rem;
+    --js-container-reading: 47.5rem;
+
+    /* Responsive Page Gutter */
+
+    --js-page-gutter: clamp(1rem, 3vw, 3rem);
+
+    /* Layout Gaps */
+
+    --js-grid-gap: clamp(1.5rem, 3vw, 2rem);
+    --js-section-gap: clamp(3rem, 6vw, 6rem);
+}
+

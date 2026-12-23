@@ -1,0 +1,146 @@
+/**
+ * JamSession Homepage
+ */
+
+.js-homepage {
+    background: var(--js-color-background);
+    padding-block: var(--js-space-8);
+}
+
+/* Featured Section */
+
+.js-homepage__featured {
+    padding-block-end: var(--js-space-8);
+    border-block-end: 1px solid var(--js-color-primary);
+}
+
+.js-featured-article {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: var(--js-grid-gap);
+}
+
+.js-featured-article__body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--js-space-4);
+}
+
+.js-featured-article__title {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: var(--js-weight-bold);
+    line-height: var(--js-leading-tight);
+}
+
+.js-featured-article__title a {
+    color: var(--js-color-heading);
+    text-decoration: none;
+}
+
+.js-featured-article__title a:hover {
+    color: var(--js-color-link);
+}
+
+.js-featured-article__excerpt {
+    margin: 0;
+    font-size: var(--js-text-lg);
+    color: var(--js-color-text-secondary);
+}
+
+.js-featured-article__image {
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--js-color-surface-muted);
+}
+
+.js-featured-article__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.js-featured-article:not(:has(.js-featured-article__image)) {
+    grid-template-columns: 1fr;
+}
+
+/* Latest Articles */
+
+.js-homepage__latest {
+    padding-block-start: var(--js-space-8);
+}
+
+.js-article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--js-grid-gap);
+}
+
+/* Empty State */
+
+.js-homepage__empty {
+    padding-block: var(--js-space-11);
+    text-align: center;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .js-article-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+
+    .js-homepage {
+        padding-block: var(--js-space-5);
+    }
+
+    .js-featured-article {
+        grid-template-columns: 1fr;
+    }
+
+    .js-featured-article__image {
+        order: -1;
+    }
+
+    .js-article-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/**
+ * Homepage integration with Astra
+ */
+
+body.home,
+body.home #page,
+body.home #content {
+    background-color: var(--js-color-canvas);
+}
+
+body.home #content > .ast-container {
+    width: 100%;
+    max-width: none;
+    padding-inline: 0;
+}
+
+.js-homepage {
+    width: 100%;
+    min-width: 0;
+}
+
+.js-homepage .js-article-card,
+.js-homepage .js-featured-article {
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}

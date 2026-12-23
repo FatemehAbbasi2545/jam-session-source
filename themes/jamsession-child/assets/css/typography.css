@@ -1,0 +1,105 @@
+/**
+ * JamSession Typography System
+ * Version: 1.0
+ */
+
+body {
+    font-family: var(--js-font-body);
+    font-size: var(--js-text-base);
+    font-weight: var(--js-weight-regular);
+    line-height: var(--js-leading-normal);
+}
+
+/* Headings */
+
+h1, h2, h3, h4, h5, h6,
+.entry-title,
+.entry-title a,
+.site-title,
+.site-title a {
+    font-family: var(--js-font-heading);
+    font-weight: var(--js-weight-semibold);
+    line-height: var(--js-leading-tight);
+}
+
+h1 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: var(--js-weight-bold);
+}
+
+h2 {
+    font-size: var(--js-text-3xl);
+}
+
+h3 {
+    font-size: var(--js-text-2xl);
+}
+
+h4 {
+    font-size: var(--js-text-xl);
+}
+
+h5 {
+    font-size: var(--js-text-lg);
+}
+
+h6 {
+    font-size: var(--js-text-base);
+}
+
+/* Article Reading Experience */
+
+.single-post .entry-content {
+    font-family: var(--js-font-body);
+    font-size: var(--js-text-lg);
+    line-height: var(--js-leading-reading);
+}
+
+.single-post .entry-content p {
+    margin-block-end: 1.5em;
+}
+
+strong, b {
+    font-weight: var(--js-weight-semibold);
+}
+
+/* User Interface */
+
+.main-header-menu,
+button,
+input,
+select,
+textarea {
+    font-family: var(--js-font-ui);
+}
+
+/* Technical Content */
+
+code, pre, kbd, samp {
+    font-family: var(--js-font-code);
+    font-size: 0.875em;
+}
+
+pre {
+    direction: ltr;
+    text-align: left;
+    line-height: var(--js-leading-code);
+    overflow-x: auto;
+}
+
+pre code {
+    font-size: inherit;
+}
+
+code, kbd, samp {
+    unicode-bidi: isolate;
+}
+
+/* Image Captions */
+
+figcaption,
+.wp-caption-text {
+    font-family: var(--js-font-body);
+    font-size: var(--js-text-sm);
+    color: var(--js-color-text-secondary);
+}

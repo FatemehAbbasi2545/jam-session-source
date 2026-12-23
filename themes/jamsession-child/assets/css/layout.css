@@ -1,0 +1,32 @@
+/**
+ * JamSession Layout System
+ * Version: 1.0
+ */
+
+.js-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--js-container-standard);
+    margin-inline: auto;
+    padding-inline: var(--js-page-gutter);
+}
+
+.js-container--wide {
+    max-width: var(--js-container-wide);
+}
+
+.js-reading-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--js-container-reading);
+    margin-inline: auto;
+}
+
+.js-section {
+    padding-block: var(--js-section-gap);
+}
+
+.js-grid {
+    display: grid;
+    gap: var(--js-grid-gap);
+}
